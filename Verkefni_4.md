@@ -36,10 +36,22 @@
 
 ## verk 4.4
 
-###koði
+### koði
 
 [koði](https://github.com/OmarAltabbaa/verkefni_4VESM/blob/main/verk4.4.py)
 
 ### myndbond
 
 [myndband](https://youtu.be/oQDTRhFu2Uo)
+
+## verk4.5
+
+### koði
+
+[arduino koði](https://github.com/OmarAltabbaa/verkefni_4VESM/blob/main/verk4.5s.ino)
+
+[python kóði](https://github.com/OmarAltabbaa/verkefni_4VESM/blob/main/verk4.5.py)
+
+### myndbond 
+
+[myndband](https://youtu.be/eD6a7F4C1ZQ)
