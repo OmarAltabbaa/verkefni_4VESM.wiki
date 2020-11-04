@@ -55,3 +55,15 @@
 ### myndbond 
 
 [myndband](https://youtu.be/eD6a7F4C1ZQ)
+
+## verk4.6
+
+### koði 
+
+[koði](https://github.com/OmarAltabbaa/verkefni_4VESM/blob/main/verk4.6.py)
+
+### mynd
+
+![mynd1](https://github.com/OmarAltabbaa/verkefni_4VESM/blob/main/verk4.6.png)
+
+![mynd2](https://github.com/OmarAltabbaa/verkefni_4VESM/blob/main/verk4.6s.jpeg)
